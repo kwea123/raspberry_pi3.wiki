@@ -10,3 +10,7 @@ python2 -m ipykernel install --user
 sudo apt-get install python-matplotlib
 # pip install hangs when running "Running setup.py install for numpy..." 
 ```
+## Pyaudio
+```
+sudo apt-get install python-pyaudio
+```

@@ -55,6 +55,9 @@ It seems there's a built-in audio player already, which is located on **card 1, 
 
 The setup part is finished.
 # Microphone test
+
+Before running the test, make sure the audio of raspberry pi is set to "HDMI" (at the right side of the toolbar, personal preference)
+
 1. The default record gain is very low, so it is suggested that you set it to the maximum.
 
 Run `amixer sset Mic 100`.

@@ -69,7 +69,7 @@ The `Limits` should vary from devices, you just need to make sure the capture pe
 
 2. Start recording
 
-Run `arecord -Dplug:default --format=S16_LE --duration=5 test.wav`.
+Run `arecord -Dplug:default -Dplughw:0,0 --format=S16_LE --duration=5 test.wav`.
 ```
 Recording WAVE 'test.wav' : Unsigned 8 bit, Rate 8000 Hz, Mono
 ```

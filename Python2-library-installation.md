@@ -14,3 +14,8 @@ sudo apt-get install python-matplotlib
 ```
 sudo apt-get install python-pyaudio
 ```
+## SpeechRecognition
+```
+pip install --no-cache-dir SpeechRecognition
+```
+**--no-cache-dir** is required to avoid `MemoryError`

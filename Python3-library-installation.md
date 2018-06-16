@@ -14,6 +14,7 @@ sudo apt-get install python3-matplotlib
 ```
 sudo apt-get install python3-pyaudio
 ```
+When reading the stream, set `exception_on_overflow = False` to avoid `IOError: [Errno Input overflowed] -9981`.
 ## SpeechRecognition
 ```
 pip3 install --no-cache-dir SpeechRecognition

@@ -87,4 +87,4 @@ You should now hear the recording that you just made.
 This will play the sound on **card 1, device 0** as specified in the argument `-Dhw:1,0`. Adapt these numbers if you want to change the output device.
 
 # Pyaudio recording/playing
-see [pyaudio](https://github.com/kwea123/raspberry_pi3/blob/master/pyaudio_test.ipynb)
+see [pyaudio](https://github.com/kwea123/raspberry_pi3/blob/master/audio/pyaudio_test.ipynb)

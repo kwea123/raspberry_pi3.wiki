@@ -1,6 +1,6 @@
 The camera used is the official camera module v2.
 # Camera setup
-1.  Insert the camera (shine part away from the ethernet port)
+1.  Insert the camera (shiny part away from the ethernet port)
 2.  Run `sudo apt-get update` and `sudo apt-get upgrade`.
 3.  From `Menu -> Preferences -> Raspberry Pi Configuration -> Interfaces`, enable camera.
 

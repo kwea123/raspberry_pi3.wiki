@@ -5,3 +5,5 @@ Make sure to specify `-j1` when running `make` or `catkin_make` because of memor
 # Install package from git
 
 [This](https://answers.ros.org/question/240235/how-to-install-packages-from-github/)
+
+**Important** : Make sure you don't have other programs running when running `catkin_make`, otherwise it will freeze even with `-j1`.
